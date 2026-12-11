@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "com.github.shynixn"
-version = "9.32.0"
+version = "9.33.0"
 
 repositories {
     mavenCentral()
@@ -32,8 +32,8 @@ dependencies {
 
     // Custom dependencies
     implementation("com.github.shynixn.shygui:shygui:1.14.0")
-    implementation("com.github.shynixn.mcutils:common:2026.18")
-    implementation("com.github.shynixn.mcutils:packet:2026.32")
+    implementation("com.github.shynixn.mcutils:common:2026.19")
+    implementation("com.github.shynixn.mcutils:packet:2026.34")
     implementation("com.github.shynixn.mcutils:pathfinder:2026.3")
     implementation("com.github.shynixn.mcutils:database:2026.3")
 
@@ -165,7 +165,8 @@ fun registerPluginJar(
                 "com/github/shynixn/petblocks/lib/com/github/shynixn/mcutils/packet/nms/v1_21_R6/**",
                 "com/github/shynixn/petblocks/lib/com/github/shynixn/mcutils/packet/nms/v1_21_R7/**",
                 "com/github/shynixn/petblocks/lib/com/github/shynixn/mcutils/packet/nms/v26_1_R1/**",
-                "com/github/shynixn/petblocks/lib/com/github/shynixn/mcutils/packet/nms/v26_2_R1/**"
+                "com/github/shynixn/petblocks/lib/com/github/shynixn/mcutils/packet/nms/v26_2_R1/**",
+                "com/github/shynixn/petblocks/lib/com/github/shynixn/mcutils/packet/nms/v26_3_R1/**"
             )
             for (path in oldNmsPaths) exclude(path)
         }
