@@ -31,7 +31,7 @@ dependencies {
     implementation("org.openjdk.nashorn:nashorn-core:15.4")
 
     // Custom dependencies
-    implementation("com.github.shynixn.shygui:shygui:1.15.0")
+    implementation("com.github.shynixn.shygui:shygui:1.14.0")
     implementation("com.github.shynixn.mcutils:common:2026.19")
     implementation("com.github.shynixn.mcutils:packet:2026.34")
     implementation("com.github.shynixn.mcutils:pathfinder:2026.3")
