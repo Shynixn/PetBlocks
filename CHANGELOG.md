@@ -1,5 +1,13 @@
 # Changelog
 
+## Release 9.33.0
+
+### Changes
+
+* #705 Added support for Minecraft 26.4.x
+
+---
+
 ## Release 9.32.0
 
 ### Changes

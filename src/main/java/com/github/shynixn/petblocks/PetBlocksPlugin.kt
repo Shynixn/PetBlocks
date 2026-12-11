@@ -122,9 +122,10 @@ class PetBlocksPlugin : JavaPlugin(), CoroutineHandler {
                 Version.VERSION_26_1_R1,
                 Version.VERSION_26_2_R1,
                 Version.VERSION_26_3_R1,
+                Version.VERSION_26_4_R1,
             )
         } else {
-            listOf(Version.VERSION_26_3_R1)
+            listOf(Version.VERSION_26_4_R1)
         }
 
         if (!Version.serverVersion.isCompatible(*versions.toTypedArray())) {
